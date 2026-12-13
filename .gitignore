@@ -1,0 +1,45 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# React
+node_modules/
+dist/
+build/
+
+# Generated datasets
+data_pipeline/generated/
+data_pipeline/output/
+*.parquet
+
+# Database backups
+database/backup_restore/dumps/
+*.dump
+
+# Machine learning artifacts
+*.pkl
+*.joblib
+
+# Workbench temporary files
+*.mwb.bak
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
