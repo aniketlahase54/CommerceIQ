@@ -43,3 +43,5 @@ database/backup_restore/dumps/
 # Operating system
 .DS_Store
 Thumbs.db
+# General backup files
+*.bak
