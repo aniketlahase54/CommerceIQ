@@ -1,0 +1,4 @@
+﻿method,trial,records_loaded,elapsed_ms,rows_per_second,validation_status
+BATCH_INSERT,1,2000,70.855,28226.66,PASS
+BATCH_INSERT,2,2000,64.964,30786.28,PASS
+BATCH_INSERT,3,2000,70.996,28170.60,PASS

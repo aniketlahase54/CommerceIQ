@@ -45,3 +45,18 @@ database/backup_restore/dumps/
 Thumbs.db
 # General backup files
 *.bak
+
+
+# ==========================================
+# CommerceIQ - Generated Synthetic Datasets
+# ==========================================
+
+/seed_data/generated/
+
+# ==========================================
+# Auto-generated Benchmark SQL Scripts
+# ==========================================
+
+/benchmarks/queries/B01_02_individual_insert.sql
+/benchmarks/queries/B01_03_batch_insert.sql
+/benchmarks/queries/B01_04_bulk_loading.sql

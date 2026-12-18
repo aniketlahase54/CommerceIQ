@@ -1,0 +1,4 @@
+﻿method,trial,records_loaded,elapsed_ms,rows_per_second,validation_status
+BULK_LOADING,1,2000,56.993,35092.03,PASS
+BULK_LOADING,2,2000,38.108,52482.42,PASS
+BULK_LOADING,3,2000,41.124,48633.40,PASS
