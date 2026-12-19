@@ -1,7 +1,7 @@
 """CommerceIQ Day 4: generate validation, intermediate or full transaction CSVs.
 
 Run from the project root:
-    python data_pipeline/generate_historical_data.py --profile full --seed 42
+    python data_pipeline/generator/generate_historical_data.py --profile full --seed 42
 
 Reads existing master CSVs. Does not connect to MySQL or modify master files.
 Uses a fixed seed, integer paise, monthly order cohorts and chronological
@@ -580,7 +580,11 @@ def main():
     parser.add_argument('--profile', choices=['validation', 'intermediate', 'full'], default='validation')
     parser.add_argument('--seed', type=int, default=42)
     args = parser.parse_args()
-    folder = Path(__file__).resolve().parent.parent / 'seed_data' / 'generated' / args.profile
+    # Resolve the CommerceIQ project root
+    project_root = Path(__file__).resolve().parents[2]
+
+# Use the existing dataset directory
+    folder = project_root / "seed_data" / "generated" / args.profile
     for name in COLUMNS:
         require(not (folder / f'{name}.csv').exists(), f'Output already exists: {name}.csv')
     if args.profile == 'full':

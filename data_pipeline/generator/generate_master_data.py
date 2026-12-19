@@ -127,7 +127,11 @@ def main():
     parser.add_argument('--seed',type=int,default=42)
     parser.add_argument('--start-date',default='2024-01-01',help='Master creation date; align transactions to this date')
     args=parser.parse_args()
-    out=Path(__file__).resolve().parent.parent/'seed_data'/'generated'/args.profile
+    # Resolve the CommerceIQ project root
+    project_root = Path(__file__).resolve().parents[2]
+
+    # Store generated CSV files in the existing dataset directory
+    out = project_root / "seed_data" / "generated" / args.profile
     if out.exists() and any(out.iterdir()): raise SystemExit(f'Output directory not empty: {out}. Move existing files before regenerating.')
     data=generate(args.profile,args.seed,args.start_date); validate(data,args.profile)
     out.mkdir(parents=True,exist_ok=True)

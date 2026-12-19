@@ -15,27 +15,27 @@ procurement, financial and inventory transaction data.
 
 ## 3. Dataset Summary
 
-| Table | Records |
-|---|---:|
-| customers | 2000 |
-| customer_addresses | 3000 |
-| categories | 50 |
-| brands | 100 |
-| products | 100 |
-| product_variants | 200 |
-| suppliers | 10 |
-| warehouses | 10 |
-| supplier_products | 300 |
-| orders | 6000 |
-| order_items | 18000 |
-| payments | 6000 |
-| shipments | 5400 |
-| returns | 600 |
-| inventory | 2000 |
-| inventory_movements | 53830 |
-| purchase_orders | 400 |
-| purchase_order_items | 2000 |
-| Total | 100000 |
+| Table                | Records |
+| -------------------- | ------: |
+| customers            |    2000 |
+| customer_addresses   |    3000 |
+| categories           |      50 |
+| brands               |     100 |
+| products             |     100 |
+| product_variants     |     200 |
+| suppliers            |      10 |
+| warehouses           |      10 |
+| supplier_products    |     300 |
+| orders               |    6000 |
+| order_items          |   18000 |
+| payments             |    6000 |
+| shipments            |    5400 |
+| returns              |     600 |
+| inventory            |    2000 |
+| inventory_movements  |   53830 |
+| purchase_orders      |     400 |
+| purchase_order_items |    2000 |
+| Total                |  100000 |
 
 ## 4. Validation Results
 
@@ -82,9 +82,9 @@ Net collected payments are not accounting profit.
 
 ## 8. Generated Deliverables
 
-- data_pipeline/generate_master_data.py
-- data_pipeline/generate_historical_data.py
-- data_pipeline/generation_rules.md
+- data_pipeline/generator/generate_master_data.py
+- data_pipeline/generator/generate_historical_data.py
+- data_pipeline/rules/generation_rules.md
 - data_pipeline/requirements.txt
 - 18 operational CSV files
 
