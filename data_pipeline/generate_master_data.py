@@ -5,9 +5,55 @@ from datetime import datetime
 import numpy as np
 import pandas as pd
 from faker import Faker
+# ============================================================
+# CommerceIQ - Dataset Generation Profiles
+# ============================================================
 
-PROFILES = {'validation': (2000,3000,50,100,100,200,10,10,300),
-            'full': (100000,150000,50,100,5000,10000,500,10,15000)}
+# Column order:
+# customers, customer_addresses, categories, brands,
+# products, product_variants, suppliers, warehouses,
+# supplier_products
+PROFILES = {
+
+    # Day 3 - 100K validation dataset
+    'validation': (
+        2000,
+        3000,
+        50,
+        100,
+        100,
+        200,
+        10,
+        10,
+        300
+    ),
+
+    # Day 4 - 1 Million intermediate dataset
+    'intermediate': (
+        20000,
+        30000,
+        50,
+        100,
+        1000,
+        2000,
+        100,
+        10,
+        3000
+    ),
+
+    # Day 4 - 5.5 Million full dataset
+    'full': (
+        100000,
+        150000,
+        50,
+        100,
+        5000,
+        10000,
+        500,
+        10,
+        15000
+    )
+}
 TABLES = ['customers','customer_addresses','categories','brands','products','product_variants','suppliers','warehouses','supplier_products']
 LOCATIONS = [('Pune','Maharashtra','411001'),('Mumbai','Maharashtra','400001'),('Delhi','Delhi','110001'),('Bengaluru','Karnataka','560001'),('Chennai','Tamil Nadu','600001'),('Hyderabad','Telangana','500001'),('Surat','Gujarat','395001'),('Jaipur','Rajasthan','302001'),('Kolkata','West Bengal','700001'),('Nagpur','Maharashtra','440001')]
 GROUPS = ['Clothing','Footwear','Kitchen','Home','Fitness','Stationery','Accessories','Personal Care','Travel','Electronics Accessories']

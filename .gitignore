@@ -60,3 +60,8 @@ Thumbs.db
 /benchmarks/queries/B01_02_individual_insert.sql
 /benchmarks/queries/B01_03_batch_insert.sql
 /benchmarks/queries/B01_04_bulk_loading.sql
+
+
+# MySQL database backups
+database/backup_restore/backups/*.sql
+database/backup_restore/backups/*.sql.gz
